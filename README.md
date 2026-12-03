@@ -1,40 +1,28 @@
 # Pixelsmith
 
-Offline pixel-art sprite editor with frame animation, built with Flutter.
-No database, no backend, works fully offline.
+An offline pixel-art sprite editor with frame animation, built in Flutter.
+No database, no backend, works offline.
 
 **Author:** Mohammad Issa (ID: 42330160)
 
 ## Features
-- Pen, eraser, fill bucket and color picker
-- Fixed color palette, 16x16 or 32x32 canvas
-- Undo and clear
-- Simple animation: add, duplicate and delete frames, play at an adjustable FPS
-- Export as PNG (current frame) or sprite sheet (all frames)
-- Save and load projects as `.json` files
+- Pen, eraser, fill bucket, color picker, undo and clear
+- Fixed palette of 8 colors, 16x16 canvas
+- Frames: add, duplicate, delete, play at 8 frames per second
 
-## Tech stack
-- Flutter and Dart
-- `CustomPainter` for the pixel canvas
-- `dart:ui` for PNG export
-- `dart:convert` for JSON save and load
-
-## Project structure
-```
-lib/
-  main.dart             app entry and screens
-  canvas_painter.dart   pixel grid drawing
-  tools.dart            pen, eraser, fill, picker, undo
-  frames.dart           frame list and playback
-  export.dart           PNG, sprite sheet, JSON save/load
-  widgets/              UI components
-```
+## Files
+| File | What it does |
+|---|---|
+| `lib/main.dart` | Starts the app |
+| `lib/editor_screen.dart` | Screen layout, tools, frames and playback |
+| `lib/canvas_painter.dart` | Draws the pixel grid |
+| `lib/flood_fill.dart` | Fill bucket |
 
 ## Run it
 ```
 flutter pub get
 flutter run
+flutter test
 ```
 
-## Status
-Course project, in progress.
+Repository: https://github.com/mhmdtriobyte/pixelsmith
