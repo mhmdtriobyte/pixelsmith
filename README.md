@@ -26,3 +26,5 @@ flutter test
 ```
 
 Repository: https://github.com/mhmdtriobyte/pixelsmith
+
+APK download: https://github.com/mhmdtriobyte/pixelsmith/releases/tag/apk
